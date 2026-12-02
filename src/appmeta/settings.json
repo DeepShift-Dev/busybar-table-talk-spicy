@@ -1,0 +1,41 @@
+{
+  "format_version": 1,
+  "version": 4,
+  "fields": {
+    "fuse": {
+      "type": "enum",
+      "label": "Fuse",
+      "description": "Off by default: no fuse, take your time. Pick a length and a fuse burns along the top of the display while a player answers; when it reaches the end, the player takes a forfeit.",
+      "options": [
+        { "value": "off", "label": "Off" },
+        { "value": "30", "label": "30 sec" },
+        { "value": "45", "label": "45 sec" },
+        { "value": "60", "label": "60 sec" },
+        { "value": "90", "label": "90 sec" }
+      ],
+      "default": "off"
+    },
+    "names": {
+      "type": "string",
+      "label": "Who's playing",
+      "description": "Names separated by commas, up to 8 letters each, in turn order. Example: Pippa, Theo, Noor. Each question then names whose turn it is, and the back display keeps each player's forfeits. Leave empty to play as one table.",
+      "max_length": 80,
+      "default": ""
+    },
+    "sounds": {
+      "type": "boolean",
+      "label": "Sounds",
+      "default": true
+    },
+    "tips": {
+      "type": "enum",
+      "label": "Show tips",
+      "description": "Once: the tips show the first time the app opens. Always: they show every time it opens.",
+      "options": [
+        { "value": "once", "label": "Once" },
+        { "value": "always", "label": "Always" }
+      ],
+      "default": "once"
+    }
+  }
+}

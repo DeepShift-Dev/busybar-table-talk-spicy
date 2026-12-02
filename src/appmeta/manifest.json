@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "io.github.deepshift-dev.spicy",
+  "name": "Table Talk Spicy",
+  "version": "1.0.0",
+  "api_version": "27.14.0",
+  "description": "A bold question game for adults: turn up the heat, deal a question, answer before the fuse burns out.",
+  "author": "DeepShift-Dev",
+  "heap_size_kib": 128
+}
