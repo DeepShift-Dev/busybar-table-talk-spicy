@@ -12,7 +12,7 @@ questions round the table, one after another, or pass on one and take a forfeit.
   game opens on Party, Mild.
 - **One question after another:** Start/Pause shows whose turn it is (just "Your turn" when no names are set) beside
   a flame, or a heart in flames in Date Night, then a flicker of flame, then the question. Answer it and press Start/Pause again: the next one comes straight away.
-- **Forfeits:** pass on a question with OK and take a forfeit instead, a playful, harmless dare written for the game.
+- **Forfeits:** pass on a question with OK and take a forfeit instead, a playful, harmless dare.
   The back display keeps tonight's tally, per player when you set names. It lasts the night, even if the app is closed
   and opened again, and starts over at 4 AM.
 - **A fuse, if you want one:** switch it on in the settings and a fuse burns along the top of the display while each
@@ -20,7 +20,7 @@ questions round the table, one after another, or pass on one and take a forfeit.
 - **Every prompt can be passed:** Back on a question goes back to the dial with no forfeit (it is still that player's
   turn, so their next question is a new one), and OK swaps a forfeit for another.
 
-212 questions and 64 forfeits, all written for this game: flirty at Mild, cheeky at Medium, steamy at Hot, never
+212 questions and 64 forfeits, all original: flirty at Mild, cheeky at Medium, steamy at Hot, never
 explicit. Everything is built in:
 no Wi-Fi, no account, nothing leaves the bar.
 

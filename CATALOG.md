@@ -22,7 +22,7 @@ comes straight away.
 ## Pass, and take a forfeit
 
 - Rather not answer? Press OK and take a forfeit instead.
-- Forfeits are playful and harmless, written for the game: hum a love song until someone names it, slow dance with
+- Forfeits are playful and harmless: hum a love song until someone names it, slow dance with
   your partner, seduce a sandwich with a dramatic monologue.
 - Want pressure? Switch on the fuse in the settings: it burns along the top of the display while each player answers,
   and blows up into a forfeit when it reaches the end.
@@ -30,7 +30,7 @@ comes straight away.
 
 ## Bold, never explicit
 
-212 questions and 64 forfeits, all written for this game: flirty at Mild, cheeky at Medium, steamy and suggestive at
+212 questions and 64 forfeits, all original: flirty at Mild, cheeky at Medium, steamy and suggestive at
 Hot, with nothing explicit, nothing about drinking, and nothing aimed at a real person. Every time it opens, the game shows an 18+ card asking
 whether everyone playing is 18 or older, and goes on only when you confirm with Start/Pause (Back leaves). **Every
 prompt can be passed:** Back on a question goes back to the dial with no forfeit, and OK swaps a forfeit for another.
